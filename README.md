@@ -1,5 +1,5 @@
 <!--
-  README — ANA CAROLINA PEREIRA RUAS
+  README — ANA CAROLINA PEREIRA RUAS (PT-BR)
   Foco: Análise de Dados | Ciência de Dados | Engenharia de Dados
   Paleta (Identidade Visual LinkedIn):
     Azul-Petróleo Profundo (base):  #0F2933
@@ -8,6 +8,8 @@
     Grafite Escuro:                 #1C252C
     Cinza-Claro (texto/borda):      #D9E2E8
 -->
+
+<p align="right"><sub><b>Português</b> &nbsp;·&nbsp; <a href="https://github.com/carolinaruas-star/carolinaruas-star/blob/main/README.en.md">English</a></sub></p>
 
 <div align="center">
 
@@ -48,7 +50,7 @@ Sou movida pela transformação de bases ruidosas e dados heterogêneos em solu�
 
 - **Análise de Dados & BI:** Modelagem de consultas analíticas em SQL (BigQuery), EDA e dashboards no Looker Studio e Power BI.
 - **Ciência de Dados & ML:** Modelos supervisionados (XGBoost, Random Forest, Decision Tree, KNN), prevenção de *data leakage* e explicabilidade com SHAP.
-- **Engenharia de Dados & Cloud:** Pipelines automatizados de ETL/ELT em Python (POO) e SQL, bancos relacionais, Docker e arquitetura em nuvem (AWS e GCP).
+- **Engenharia de Dados & Cloud:** Pipelines automatizados de ETL/ELT em Python (POO) e SQL, bancos relacionais, Docker e arquitetura em nuvem (AWS, GCP e Azure).
 
 ---
 
@@ -86,7 +88,7 @@ Desenvolvimento de algoritmos supervisionados para classificação e regressão 
 
 Construção de fluxos automatizados de ingestão, sanitização e transformação de dados (ETL/ELT), estruturação de bancos relacionais, APIs e deploy em nuvem.
 
-`ETL/ELT` `Python (POO)` `Docker` `FastAPI` `AWS` `GCP`
+`ETL/ELT` `Python (POO)` `Docker` `FastAPI` `AWS` `GCP` `Azure`
 
 </td>
 </tr>
@@ -172,11 +174,15 @@ Modelagem preditiva aplicada, bancos de dados habilitados para IA e SQL analíti
 ## Stack Técnica
 
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=python,sklearn,pytorch,gcp,aws,docker,fastapi,sqlite,git,github,vscode,r&theme=dark" /><br>
+  <img src="https://skillicons.dev/icons?i=python,sklearn,pytorch,aws,gcp,azure,docker,fastapi,sqlite,postgres,git,github,vscode,r&theme=dark" /><br>
   <img src="https://img.shields.io/badge/SQL-1E4D5C?style=for-the-badge&logo=postgresql&logoColor=white" />
   <img src="https://img.shields.io/badge/Google_BigQuery-2A6F82?style=for-the-badge&logo=googlebigquery&logoColor=white" />
-  <img src="https://img.shields.io/badge/Looker_Studio-1E4D5C?style=for-the-badge&logo=looker&logoColor=white" />
+  <img src="https://img.shields.io/badge/Microsoft_Fabric-1E4D5C?style=for-the-badge&logo=microsoft&logoColor=white" />
+  <img src="https://img.shields.io/badge/Looker_Studio-2A6F82?style=for-the-badge&logo=looker&logoColor=white" />
   <img src="https://img.shields.io/badge/Power_BI-0F2933?style=for-the-badge&logo=powerbi&logoColor=white" />
+  <img src="https://img.shields.io/badge/Vertex_AI_%26_ADK-1E4D5C?style=for-the-badge&logo=googlecloud&logoColor=white" />
+  <img src="https://img.shields.io/badge/Azure_AI_Foundry-2A6F82?style=for-the-badge&logo=microsoftazure&logoColor=white" />
+  <img src="https://img.shields.io/badge/MCP_%26_AI_Agents-0F2933?style=for-the-badge" />
   <img src="https://img.shields.io/badge/QGIS-1E4D5C?style=for-the-badge&logo=qgis&logoColor=white" />
   <img src="https://img.shields.io/badge/ArcGIS-2A6F82?style=for-the-badge&logo=arcgis&logoColor=white" />
 </p>
@@ -188,6 +194,7 @@ Modelagem preditiva aplicada, bancos de dados habilitados para IA e SQL analíti
 | Projeto | Descrição | Tecnologias | Link |
 |---|---|---|---|
 | **Credit Score Classifier** | Classificação de risco de crédito com 100k registros, validação agrupada (`GroupShuffleSplit`) contra *data leakage* e explicabilidade com SHAP (F1 Macro: 69,33%) | ![](https://img.shields.io/badge/Python-XGBoost-1E4D5C) ![](https://img.shields.io/badge/Scikit--learn-SHAP-2A6F82) | [ver repositório](https://github.com/carolinaruas-star/Credit_Score_Classifier) |
+| **Spotify & Streaming Analytics** | Estudo de caso de Business Analytics na Laboratória, cruzando bases de streams e presença multiplataforma (`track_in_spotify` e `track_in_competition`) via SQL analítico no BigQuery e Looker Studio | ![](https://img.shields.io/badge/SQL-BigQuery-1E4D5C) ![](https://img.shields.io/badge/Looker_Studio-Analytics-2A6F82) | [ver perfil](https://github.com/carolinaruas-star) |
 | **WoodInsight PY** | Pipeline automatizado em POO para ingestão e limpeza de 1.000 registros de preços, eliminação de 287 anomalias e segmentação por Curva ABC (< 3s) | ![](https://img.shields.io/badge/Python_(POO)-Pandas-1E4D5C) ![](https://img.shields.io/badge/NumPy-Seaborn-2A6F82) | [ver repositório](https://github.com/carolinaruas-star/curso-analise-preditiva/tree/main/wood-insight-py) |
 | **Manutenção Preditiva 4.0** | Pipeline preditivo com 10.000 registros de sensores industriais para detecção de falhas, aplicando balanceamento SMOTE, KNN e Árvores de Decisão | ![](https://img.shields.io/badge/Python-Machine_Learning-1E4D5C) ![](https://img.shields.io/badge/SMOTE-An%C3%A1lise_Preditiva-2A6F82) | [ver repositório](https://github.com/carolinaruas-star/curso-analise-preditiva) |
 | **Jornada Pokémon** | Aplicação web interativa com consumo de API externa (PokéAPI), regras de negócio e persistência relacional em SQLite | ![](https://img.shields.io/badge/Python-FastAPI-1E4D5C) ![](https://img.shields.io/badge/SQLite-JavaScript-2A6F82) | [ver repositório](https://github.com/carolinaruas-star/pokemon-journey) |
@@ -226,10 +233,17 @@ Modelagem preditiva aplicada, bancos de dados habilitados para IA e SQL analíti
   <br/>
   <sub><em>Em preparação</em></sub>
 </td>
+
+<td align="center" width="220">
+  <br/><br/>
+  ⏳🔜
+  <br/><br/>
+  <em>Próxima certificação em breve</em>
+</td>
 </tr>
 </table>
 
-<h3 align="left">Amazon Web Services (AWS) — Training & Cloud Quest</h3>
+<h3 align="left">AWS Cloud Quest</h3>
 
 <table align="center">
 <tr>
@@ -242,29 +256,56 @@ Modelagem preditiva aplicada, bancos de dados habilitados para IA e SQL analíti
 </td>
 
 <td align="center" width="200">
+  <br/><br/>
+  ⏳🔜
+  <br/><br/>
+  <em>Em breve</em>
+</td>
+
+<td align="center" width="200">
+  <br/><br/>
+  ⏳🔜
+  <br/><br/>
+  <em>Em breve</em>
+</td>
+</tr>
+</table>
+
+<h3 align="left">AWS Academy</h3>
+
+<table align="center">
+<tr>
+<td align="center" width="210">
   <img src="https://images.credly.com/size/680x680/images/7fa09e71-4149-4d59-9066-14fc8a3e0f39/blob" width="130" alt="AWS Academy Graduate - Generative AI Foundations" />
-  <br/>
+  <br/><br/>
   <strong>AWS Academy: Generative AI Foundations</strong>
   <br/>
   <sub>Amazon Web Services · ago/2026</sub>
 </td>
 
-<td align="center" width="200">
-  <img src="https://images.credly.com/size/680x680/images/e3541a0c-dd4a-4820-8052-5001006efc85/blob" width="130" alt="AWS Academy Graduate - Cloud Foundations" /> 
-  <br/>
+<td align="center" width="210">
+  <img src="https://images.credly.com/size/680x680/images/e3541a0c-dd4a-4820-8052-5001006efc85/blob" width="130" alt="AWS Academy Graduate - Cloud Foundations" />
+  <br/><br/>
   <strong>AWS Academy: Cloud Foundations</strong>
   <br/>
   <sub>Amazon Web Services · ago/2026</sub>
 </td>
+
+<td align="center" width="210">
+  <br/><br/>
+  ⏳🔜
+  <br/><br/>
+  <em>Em breve</em>
+</td>
 </tr>
 </table>
 
-<h3 align="left">Google Cloud & Cisco — Dados, Engenharia & Agentes de IA</h3>
+<h3 align="left">Google Cloud — Agentes de IA & Gemini Enterprise</h3>
 
 <table align="center">
 <tr>
 <td align="center" width="200">
-  <img src="" width="130" alt="Deploy Multi-Agent Architectures" />
+  <img src="https://github.com/user-attachments/assets/bcc1a58c-daa1-435c-a1ec-461fc81ef8d6" width="150" alt="Deploy Multi-Agent Architectures" />
   <br/>
   <strong>Deploy Multi-Agent Architectures</strong>
   <br/>
@@ -272,7 +313,7 @@ Modelagem preditiva aplicada, bancos de dados habilitados para IA e SQL analíti
 </td>
 
 <td align="center" width="200">
-  <img src="" width="130" alt="Engineer AI Agents with Agent Development Kit (ADK)" />
+  <img src="https://github.com/user-attachments/assets/a8250d94-e628-4a5e-b761-5f217f96f17a" width="150" alt="Engineer AI Agents with Agent Development Kit (ADK)" />
   <br/>
   <strong>Engineer AI Agents with ADK</strong>
   <br/>
@@ -280,9 +321,9 @@ Modelagem preditiva aplicada, bancos de dados habilitados para IA e SQL analíti
 </td>
 
 <td align="center" width="200">
-  <img src="" width="130" alt="Build a Data Warehouse with BigQuery" />
+  <img src="https://github.com/user-attachments/assets/36cfb4ab-921f-4e4e-a26b-73eeb169024c" width="150" alt="Orchestrate Multi-agent Workflows with Gemini Enterprise" />
   <br/>
-  <strong>Build a Data Warehouse with BigQuery</strong>
+  <strong>Orchestrate Multi-agent Workflows</strong>
   <br/>
   <sub>Google Cloud · jul/2026</sub>
 </td>
@@ -290,15 +331,7 @@ Modelagem preditiva aplicada, bancos de dados habilitados para IA e SQL analíti
 
 <tr>
 <td align="center" width="200">
-  <img src="" width="130" alt="Orchestrate Multi-agent Workflows with Gemini Enterprise" />
-  <br/>
-  <strong>Orchestrate Multi-agent Workflows</strong>
-  <br/>
-  <sub>Google Cloud · jul/2026</sub>
-</td>
-
-<td align="center" width="200">
-  <img src="" width="130" alt="Create Your First Gemini Enterprise Application" /> 
+  <img src="https://github.com/user-attachments/assets/8a85d285-4af1-4c76-b246-3b8327db3e6c" width="150" alt="Create Your First Gemini Enterprise Application" />
   <br/>
   <strong>Create Your First Gemini Enterprise App</strong>
   <br/>
@@ -306,17 +339,36 @@ Modelagem preditiva aplicada, bancos de dados habilitados para IA e SQL analíti
 </td>
 
 <td align="center" width="200">
-  <img src="" width="130" alt="Develop AI-Powered Prototypes in Google AI Studio" />
+  <img src="https://github.com/user-attachments/assets/71b182f6-6fa9-4f27-9f61-076c6d73c861" width="150" alt="Develop AI-Powered Prototypes in Google AI Studio" />
   <br/>
   <strong>AI-Powered Prototypes in Google AI Studio</strong>
   <br/>
   <sub>Google Cloud · jul/2026</sub>
 </td>
-</tr>
 
+<td align="center" width="200">
+  <br/><br/>
+  ⏳🔜
+  <br/><br/>
+  <em>Em breve</em>
+</td>
+</tr>
+</table>
+
+<h3 align="left">Google Cloud — Engenharia de Dados & Infraestrutura</h3>
+
+<table align="center">
 <tr>
 <td align="center" width="200">
-  <img src="" width="130" alt="Implement Event-Driven Messaging and Automation Workflows" />
+  <img src="https://github.com/user-attachments/assets/0a6717eb-ea29-49f9-a437-7a0937ab4ae6" width="150" alt="Build a Data Warehouse with BigQuery" />
+  <br/>
+  <strong>Build a Data Warehouse with BigQuery</strong>
+  <br/>
+  <sub>Google Cloud · jul/2026</sub>
+</td>
+
+<td align="center" width="200">
+  <img src="https://github.com/user-attachments/assets/ebbe42c6-b5f0-47b9-95ff-cfd1bb5eb524" width="150" alt="Implement Event-Driven Messaging and Automation Workflows" />
   <br/>
   <strong>Event-Driven Messaging & Automation</strong>
   <br/>
@@ -324,19 +376,11 @@ Modelagem preditiva aplicada, bancos de dados habilitados para IA e SQL analíti
 </td>
 
 <td align="center" width="200">
-  <img src="" width="130" alt="The Basics of Google Cloud Compute Skill Badge" />
+  <img src="https://github.com/user-attachments/assets/4a8c6b73-7a19-4dba-923c-c88ab4e0a902" width="150" alt="The Basics of Google Cloud Compute Skill Badge" />
   <br/>
   <strong>The Basics of Google Cloud Compute</strong>
   <br/>
   <sub>Google Cloud · jul/2026</sub>
-</td>
-
-<td align="center" width="200">
-  <img src="https://images.credly.com/size/680x680/images/68c0b94d-f6ac-40b1-a0e0-921439eb092e/image.png" width="130" alt="Python Essentials 1" />
-  <br/>
-  <strong>Python Essentials 1</strong>
-  <br/>
-  <sub>Cisco Networking Academy · ago/2026</sub>
 </td>
 </tr>
 </table>
@@ -355,7 +399,33 @@ Modelagem preditiva aplicada, bancos de dados habilitados para IA e SQL analíti
 
 </details>
 
-<h3 align="left">Microsoft Learn — Badges & Trilhas</h3>
+<h3 align="left">Cisco Networking Academy</h3>
+
+<table align="center">
+<tr>
+<td align="center" width="200">
+  <img src="https://images.credly.com/size/680x680/images/68c0b94d-f6ac-40b1-a0e0-921439eb092e/image.png" width="130" alt="Python Essentials 1" />
+  <br/>
+  <strong>Python Essentials 1</strong>
+  <br/>
+  <sub>Cisco Networking Academy · ago/2026</sub>
+</td>
+
+<td align="center" width="200">
+  <br/><br/>
+  ⏳🔜
+  <br/><br/>
+  <em>Em breve</em>
+</td>
+
+<td align="center" width="200">
+  <br/><br/>
+  ⏳🔜
+  <br/><br/>
+  <em>Em breve</em>
+</td>
+</tr>
+</table>
 
 <h3 align="left">Microsoft Learn — Troféus, Dados (Fabric) & Agentes de IA</h3>
 
@@ -445,6 +515,8 @@ Modelagem preditiva aplicada, bancos de dados habilitados para IA e SQL analíti
 - **Cursos Oficiais Concluídos:** *Develop AI apps and agents on Azure* (set/2026), *Transform business workflows with generative AI* (ago/2026) e *Introduction to AI in Azure* (jul/2026).
 
 </details>
+
+---
 
 ## Contribuições
 
