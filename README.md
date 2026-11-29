@@ -1,5 +1,9 @@
 <!--
+<<<<<<< HEAD
   README — ANA CAROLINA PEREIRA RUAS (PT-BR)
+=======
+  README — ANA CAROLINA PEREIRA RUAS
+>>>>>>> 19b8c7f62fa83cf8e4e13a76cd8517fde96c3ec3
   Foco: Análise de Dados | Ciência de Dados | Engenharia de Dados
   Paleta (Identidade Visual LinkedIn):
     Azul-Petróleo Profundo (base):  #0F2933
@@ -9,13 +13,20 @@
     Cinza-Claro (texto/borda):      #D9E2E8
 -->
 
+<<<<<<< HEAD
 <p align="right"><sub><b>Português</b> &nbsp;·&nbsp; <a href="https://github.com/carolinaruas-star/carolinaruas-star/blob/main/README.en.md">English</a></sub></p>
 
+=======
+>>>>>>> 19b8c7f62fa83cf8e4e13a76cd8517fde96c3ec3
 <div align="center">
 
 # Carolina Ruas
 
+<<<<<<< HEAD
 <img src="https://readme-typing-svg.demolab.com/?font=Raleway&size=20&pause=1000&color=2A6F82&background=FFFFFF00&center=true&vCenter=true&width=750&lines=An%C3%A1lise+de+Dados+%7C+Ci%C3%AAncia+de+Dados+%7C+Engenharia+de+Dados;Python+%E2%80%A2+SQL+%E2%80%A2+ETL+%E2%80%A2+Machine+Learning+%E2%80%A2+Cloud;transformando+dados+complexos+em+decis%C3%B5es+estrat%C3%A9gicas" alt="Typing SVG" />
+=======
+<img src="https://readme-typing-svg.demolab.com/?font=Raleway&size=20&pause=1000&color=2A6F82&background=FFFFFF00&center=true&vCenter=true&width=750&lines=An%C3%A1lise+de+Dados+%7C+Ci%C3%AAncia+de+Dados+%7C+Engenharia+de+Dados;Python+%E2%80%A2+SQL+%E2%80%A2+ETL/+%E2%80%A2+Machine+Learning+%E2%80%A2+Cloud;transformando+dados+complexos+em+decis%C3%B5es+estrat%C3%A9gicas" alt="Typing SVG" />
+>>>>>>> 19b8c7f62fa83cf8e4e13a76cd8517fde96c3ec3
 
 <div></div>
 <img src="https://img.shields.io/badge/An%C3%A1lise%20de%20Dados-1E4D5C?style=for-the-badge&labelColor=0F2933" />
@@ -50,7 +61,11 @@ Sou movida pela transformação de bases ruidosas e dados heterogêneos em solu�
 
 - **Análise de Dados & BI:** Modelagem de consultas analíticas em SQL (BigQuery), EDA e dashboards no Looker Studio e Power BI.
 - **Ciência de Dados & ML:** Modelos supervisionados (XGBoost, Random Forest, Decision Tree, KNN), prevenção de *data leakage* e explicabilidade com SHAP.
+<<<<<<< HEAD
 - **Engenharia de Dados & Cloud:** Pipelines automatizados de ETL/ELT em Python (POO) e SQL, bancos relacionais, Docker e arquitetura em nuvem (AWS, GCP e Azure).
+=======
+- **Engenharia de Dados & Cloud:** Pipelines automatizados de ETL/ELT em Python (POO) e SQL, bancos relacionais, Docker e arquitetura em nuvem (AWS e GCP).
+>>>>>>> 19b8c7f62fa83cf8e4e13a76cd8517fde96c3ec3
 
 ---
 
@@ -88,7 +103,11 @@ Desenvolvimento de algoritmos supervisionados para classificação e regressão 
 
 Construção de fluxos automatizados de ingestão, sanitização e transformação de dados (ETL/ELT), estruturação de bancos relacionais, APIs e deploy em nuvem.
 
+<<<<<<< HEAD
 `ETL/ELT` `Python (POO)` `Docker` `FastAPI` `AWS` `GCP` `Azure`
+=======
+`ETL/ELT` `Python (POO)` `Docker` `FastAPI` `AWS` `GCP`
+>>>>>>> 19b8c7f62fa83cf8e4e13a76cd8517fde96c3ec3
 
 </td>
 </tr>
@@ -194,7 +213,11 @@ Modelagem preditiva aplicada, bancos de dados habilitados para IA e SQL analíti
 | Projeto | Descrição | Tecnologias | Link |
 |---|---|---|---|
 | **Credit Score Classifier** | Classificação de risco de crédito com 100k registros, validação agrupada (`GroupShuffleSplit`) contra *data leakage* e explicabilidade com SHAP (F1 Macro: 69,33%) | ![](https://img.shields.io/badge/Python-XGBoost-1E4D5C) ![](https://img.shields.io/badge/Scikit--learn-SHAP-2A6F82) | [ver repositório](https://github.com/carolinaruas-star/Credit_Score_Classifier) |
+<<<<<<< HEAD
 | **Spotify & Streaming Analytics** | Estudo de caso de Business Analytics na Laboratória, cruzando bases de streams e presença multiplataforma (`track_in_spotify` e `track_in_competition`) via SQL analítico no BigQuery e Looker Studio | ![](https://img.shields.io/badge/SQL-BigQuery-1E4D5C) ![](https://img.shields.io/badge/Looker_Studio-Analytics-2A6F82) | [ver perfil](https://github.com/carolinaruas-star) |
+=======
+| **Spotify & Streaming Analytics** | Estudo de caso de Business Analytics na Laboratória, cruzando bases de streams e presença multiplataforma (`track_in_spotify` e `track_in_competition`) via SQL analítico e BI | ![](https://img.shields.io/badge/SQL-BigQuery-1E4D5C) ![](https://img.shields.io/badge/Looker_Studio-Analytics-2A6F82) | [ver perfil](https://github.com/carolinaruas-star) |
+>>>>>>> 19b8c7f62fa83cf8e4e13a76cd8517fde96c3ec3
 | **WoodInsight PY** | Pipeline automatizado em POO para ingestão e limpeza de 1.000 registros de preços, eliminação de 287 anomalias e segmentação por Curva ABC (< 3s) | ![](https://img.shields.io/badge/Python_(POO)-Pandas-1E4D5C) ![](https://img.shields.io/badge/NumPy-Seaborn-2A6F82) | [ver repositório](https://github.com/carolinaruas-star/curso-analise-preditiva/tree/main/wood-insight-py) |
 | **Manutenção Preditiva 4.0** | Pipeline preditivo com 10.000 registros de sensores industriais para detecção de falhas, aplicando balanceamento SMOTE, KNN e Árvores de Decisão | ![](https://img.shields.io/badge/Python-Machine_Learning-1E4D5C) ![](https://img.shields.io/badge/SMOTE-An%C3%A1lise_Preditiva-2A6F82) | [ver repositório](https://github.com/carolinaruas-star/curso-analise-preditiva) |
 | **Jornada Pokémon** | Aplicação web interativa com consumo de API externa (PokéAPI), regras de negócio e persistência relacional em SQLite | ![](https://img.shields.io/badge/Python-FastAPI-1E4D5C) ![](https://img.shields.io/badge/SQLite-JavaScript-2A6F82) | [ver repositório](https://github.com/carolinaruas-star/pokemon-journey) |
@@ -275,24 +298,43 @@ Modelagem preditiva aplicada, bancos de dados habilitados para IA e SQL analíti
 
 <table align="center">
 <tr>
+<<<<<<< HEAD
 <td align="center" width="210">
   <img src="https://images.credly.com/size/680x680/images/7fa09e71-4149-4d59-9066-14fc8a3e0f39/blob" width="130" alt="AWS Academy Graduate - Generative AI Foundations" />
   <br/><br/>
   <strong>AWS Academy: Generative AI Foundations</strong>
+=======
+<td align="center" valign="top" width="210">
+  <img src="https://images.credly.com/size/680x680/images/7fa09e71-4149-4d59-9066-14fc8a3e0f39/blob" width="130" height="130" alt="AWS Academy Graduate - Generative AI Foundations" />
+  <br/>
+  <strong>AWS Academy:<br/>Generative AI Foundations</strong>
+>>>>>>> 19b8c7f62fa83cf8e4e13a76cd8517fde96c3ec3
   <br/>
   <sub>Amazon Web Services · ago/2026</sub>
 </td>
 
+<<<<<<< HEAD
 <td align="center" width="210">
   <img src="https://images.credly.com/size/680x680/images/e3541a0c-dd4a-4820-8052-5001006efc85/blob" width="130" alt="AWS Academy Graduate - Cloud Foundations" />
   <br/><br/>
   <strong>AWS Academy: Cloud Foundations</strong>
+=======
+<td align="center" valign="top" width="210">
+  <img src="https://images.credly.com/size/680x680/images/e3541a0c-dd4a-4820-8052-5001006efc85/blob" width="130" height="130" alt="AWS Academy Graduate - Cloud Foundations" />
+  <br/>
+  <strong>AWS Academy:<br/>Cloud Foundations</strong>
+>>>>>>> 19b8c7f62fa83cf8e4e13a76cd8517fde96c3ec3
   <br/>
   <sub>Amazon Web Services · ago/2026</sub>
 </td>
 
+<<<<<<< HEAD
 <td align="center" width="210">
   <br/><br/>
+=======
+<td align="center" valign="middle" width="210">
+  <br/>
+>>>>>>> 19b8c7f62fa83cf8e4e13a76cd8517fde96c3ec3
   ⏳🔜
   <br/><br/>
   <em>Em breve</em>
@@ -550,4 +592,8 @@ Modelagem preditiva aplicada, bancos de dados habilitados para IA e SQL analíti
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2933,50:1E4D5C,100:2A6F82&height=100&section=footer" width="100%"/>
 
+<<<<<<< HEAD
 </div>
+=======
+</div>
+>>>>>>> 19b8c7f62fa83cf8e4e13a76cd8517fde96c3ec3
